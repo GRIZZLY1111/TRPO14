@@ -1,0 +1,96 @@
+﻿<Page x:Class="TRPO12.Pages.Personal"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:TRPO12.Pages"
+      xmlns:converters="clr-namespace:TRPO12.Converter"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Personal">
+
+    <Page.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="Padding" Value="5"/>
+        </Style>
+        <converters:PhoneConverter x:Key="PhoneConverter"/>
+        <converters:ModeratorConvertor x:Key="ModeratorConvertor"/>
+    </Page.Resources>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <StackPanel>
+            <StackPanel>
+                <Button Style="{StaticResource StandardButton}" Click="back">Назад</Button>
+                <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="Профиль:"/>
+                <StackPanel Style="{StaticResource StackPanelOrientationH}">
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="Id:"/>
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="{Binding User.Id}"/>
+                </StackPanel>
+                <StackPanel Style="{StaticResource StackPanelOrientationH}">
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="Login:"/>
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="{Binding User.Login}"/>
+                </StackPanel>
+                <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="Аватар"/>
+                <Image Source="{Binding UserProfile.AvatarUrl}" 
+                   Height="30" Width="50" 
+                   HorizontalAlignment="Left"/>
+                <StackPanel Style="{StaticResource StackPanelOrientationH}">
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="Имя:"/>
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="{Binding User.Name}"/>
+                </StackPanel>
+                <StackPanel Style="{StaticResource StackPanelOrientationH}">
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="Email:"/>
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="{Binding User.Email}"/>
+                </StackPanel>
+                <StackPanel Style="{StaticResource StackPanelOrientationH}">
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="Номер телефона:"/>
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="{Binding UserProfile.Phone, Converter={StaticResource PhoneConverter}}"/>
+                </StackPanel>
+                <StackPanel Style="{StaticResource StackPanelOrientationH}">
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="День рождения:"/>
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="{Binding UserProfile.Birthday, StringFormat='{}{0:dd.MM.yyyy}'}"/>
+                </StackPanel>
+                <StackPanel Style="{StaticResource StackPanelOrientationH}">
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="Биография:"/>
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="{Binding UserProfile.Bio}"/>
+                </StackPanel>
+                <StackPanel Style="{StaticResource StackPanelOrientationH}">
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="Дата создания пользователя"/>
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="{Binding User.CreatedAt, StringFormat={}{0:dd.MM.yyyy}}"/>
+                </StackPanel>
+                <StackPanel Style="{StaticResource StackPanelOrientationH}">
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="Роль:"/>
+                    <TextBlock Style="{StaticResource TextBlockWithMargin}" Text="{Binding User.Role.Title}"/>
+                </StackPanel>
+            </StackPanel>
+        </StackPanel>
+        <ListView Grid.Column="1" ItemsSource="{Binding UserGroups}" Style="{StaticResource ListViewBackground}">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel>
+                        <TextBlock Style="{StaticResource TextBlockWithMargin}">
+                            <Run Text="Группа: "/>      
+                            <Run Text="{Binding InterestGroup.Title}"/>
+                        </TextBlock>
+                        <TextBlock Style="{StaticResource TextBlockWithMargin}">
+                            <Run Text="Описание: "/>        
+                            <Run Text="{Binding InterestGroup.Description}"/>
+                        </TextBlock>
+                        <TextBlock Style="{StaticResource TextBlockWithMargin}">
+                            <Run Text="Роль: "/>    
+                            <Run Text="{Binding IsModerator, Converter={StaticResource ModeratorConvertor}}"/>
+                        </TextBlock>
+                        <TextBlock Style="{StaticResource TextBlockWithMargin}">
+                            <Run Text="Дата вступления: "/>     
+                            <Run Text="{Binding JoinedAt, StringFormat={}{0:dd.MM.yyyy}}"/>
+                        </TextBlock>
+                    </StackPanel>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </Grid>
+</Page>

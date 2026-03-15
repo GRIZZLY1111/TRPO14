@@ -1,0 +1,61 @@
+﻿<Page x:Class="TRPO12.Pages.AddUserInterestGroup"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:TRPO12.Pages"
+      xmlns:validators="clr-namespace:TRPO12.ValidationRules"
+      xmlns:services="clr-namespace:TRPO12.Service"
+      xmlns:converters="clr-namespace:TRPO12.Converter"
+      xmlns:m="http://materialdesigninxaml.net/winfx/xaml/themes"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="AddUserInterestGroup">
+    
+    <Page.Resources>
+        <services:UsersService x:Key="uService"/>
+        <services:InterestGroupService x:Key="iService"/>
+        <services:UserInterestGroupService x:Key="iuService"/>
+        <converters:ModeratorConvertor x:Key="ModeratorConvertor"/>
+    </Page.Resources>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <StackPanel>
+            <StackPanel>
+                <Label>Пользователь</Label>
+                <ComboBox ItemsSource="{Binding Source={StaticResource uService}, 
+                    Path=Users}" DisplayMemberPath="Login"
+                    SelectedItem="{Binding User}"/>
+            </StackPanel>
+            <StackPanel>
+                <Label>Группа интересов</Label>
+                <ComboBox ItemsSource="{Binding Source={StaticResource iService}, 
+                    Path=InterestGroups}" DisplayMemberPath="Title"
+                    SelectedItem="{Binding InterestGroup}"/>
+            </StackPanel>
+            <StackPanel Style="{StaticResource StackPanelOrientationH}">
+                <Label>Пользователь является модератором</Label>
+                <CheckBox IsChecked="{Binding IsModerator}"/>
+            </StackPanel>
+            <StackPanel Style="{StaticResource StackPanelOrientationH}">
+                <Label>Дата вступления</Label>
+                <DatePicker Style="{StaticResource DatePickerSucces}" m:HintAssist.Hint="dd.MM.yyyy">
+                    <DatePicker.SelectedDate>
+                        <Binding Path="JoinedAt" UpdateSourceTrigger="PropertyChanged" 
+                            StringFormat='{}{0:dd.MM.yyyy}'>
+                            <Binding.ValidationRules>
+                                <validators:DataValidation/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </DatePicker.SelectedDate>
+                </DatePicker>
+            </StackPanel>
+            <StackPanel>
+                <Button Style="{StaticResource StandardButton}" Click="save">Сохранить</Button>
+                <Button Style="{StaticResource StandardButton}" Click="back">Назад</Button>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Page>

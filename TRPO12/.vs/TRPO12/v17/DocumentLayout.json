@@ -1,0 +1,833 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\personal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\personal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\service\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\service\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\personal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\personal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\interestgroupform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\interestgroupform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\interestgroupform.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\interestgroupform.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\adduserinterestgroup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\adduserinterestgroup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\models\\userinterestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\models\\userinterestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\interestgrouplist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\interestgrouplist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\adduserinterestgroup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\adduserinterestgroup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\styles\\ui\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\styles\\ui\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\studentformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\studentformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\studentformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\studentformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\interestgrouplist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\interestgrouplist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\rolelist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\rolelist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\rolelist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\rolelist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\roleform.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\roleform.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\service\\userinterestgroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\service\\userinterestgroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\validationrules\\datavalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\validationrules\\datavalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\service\\interestgroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\service\\interestgroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\service\\rolesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\service\\rolesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\validationrules\\passwordvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\validationrules\\passwordvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\validationrules\\numbervalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\validationrules\\numbervalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\validationrules\\necessarilyvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\validationrules\\necessarilyvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\validationrules\\namevalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\validationrules\\namevalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\validationrules\\loginvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\validationrules\\loginvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\validationrules\\emailvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\validationrules\\emailvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\styles\\theme\\default.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\styles\\theme\\default.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\styles\\theme\\dark.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\styles\\theme\\dark.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\service\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\service\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\pages\\roleform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\pages\\roleform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\models\\interestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\models\\interestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\migrations\\20260306165456_addinterestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\migrations\\20260306165456_addinterestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\migrations\\20260228101811_initialsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\migrations\\20260228101811_initialsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\converter\\phoneconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\converter\\phoneconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|c:\\users\\admin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\trpo\\trpo12_primer-main\\trpo12\\trpo12\\converter\\moderatorconvertor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC4B831A-6A5C-4358-8BD7-7C5D4EEDFE2D}|TRPO12\\TRPO12.csproj|solutionrelative:trpo12\\converter\\moderatorconvertor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12\\TRPO12\\TRPO12\\Migrations\\20260130142923_InitialDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12\\TRPO12\\TRPO12\\Migrations\\20260130142734_InitialDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12\\TRPO12\\TRPO12\\Migrations\\20260130142046_InitialDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Personal.xaml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\Personal.xaml",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\Personal.xaml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\Personal.xaml",
+              "RelativeToolTip": "TRPO12\\Pages\\Personal.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-15T09:31:19.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InterestGroupForm.xaml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\InterestGroupForm.xaml",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\InterestGroupForm.xaml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\InterestGroupForm.xaml",
+              "RelativeToolTip": "TRPO12\\Pages\\InterestGroupForm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-06T17:04:04.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InterestGroupForm.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\InterestGroupForm.xaml.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\InterestGroupForm.xaml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\InterestGroupForm.xaml.cs",
+              "RelativeToolTip": "TRPO12\\Pages\\InterestGroupForm.xaml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwBkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T17:28:45.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Personal.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\Personal.xaml.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\Personal.xaml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\Personal.xaml.cs",
+              "RelativeToolTip": "TRPO12\\Pages\\Personal.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:48:36.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsersService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Service\\UsersService.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Service\\UsersService.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Service\\UsersService.cs",
+              "RelativeToolTip": "TRPO12\\Service\\UsersService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T06:46:50.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddUserInterestGroup.xaml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\AddUserInterestGroup.xaml",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\AddUserInterestGroup.xaml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\AddUserInterestGroup.xaml",
+              "RelativeToolTip": "TRPO12\\Pages\\AddUserInterestGroup.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-14T08:40:19.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserInterestGroup.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Models\\UserInterestGroup.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Models\\UserInterestGroup.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Models\\UserInterestGroup.cs",
+              "RelativeToolTip": "TRPO12\\Models\\UserInterestGroup.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T10:22:04.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "TRPO12\\Pages\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-30T14:38:42.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InterestGroupList.xaml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\InterestGroupList.xaml",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\InterestGroupList.xaml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\InterestGroupList.xaml",
+              "RelativeToolTip": "TRPO12\\Pages\\InterestGroupList.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-06T17:04:51.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "TRPO12\\Pages\\MainPage.xaml.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwE0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T14:40:04.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddUserInterestGroup.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\AddUserInterestGroup.xaml.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\AddUserInterestGroup.xaml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\AddUserInterestGroup.xaml.cs",
+              "RelativeToolTip": "TRPO12\\Pages\\AddUserInterestGroup.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwCIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:44:34.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Button.xaml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Styles\\UI\\Button.xaml",
+              "RelativeDocumentMoniker": "TRPO12\\Styles\\UI\\Button.xaml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Styles\\UI\\Button.xaml",
+              "RelativeToolTip": "TRPO12\\Styles\\UI\\Button.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-27T16:53:45.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudentFormPage.xaml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\StudentFormPage.xaml",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\StudentFormPage.xaml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\StudentFormPage.xaml",
+              "RelativeToolTip": "TRPO12\\Pages\\StudentFormPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-30T14:39:08.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StudentFormPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\StudentFormPage.xaml.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\StudentFormPage.xaml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\StudentFormPage.xaml.cs",
+              "RelativeToolTip": "TRPO12\\Pages\\StudentFormPage.xaml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowDgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T14:42:06.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "InterestGroupList.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\InterestGroupList.xaml.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\InterestGroupList.xaml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\InterestGroupList.xaml.cs",
+              "RelativeToolTip": "TRPO12\\Pages\\InterestGroupList.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T17:23:58.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RoleList.xaml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\RoleList.xaml",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\RoleList.xaml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\RoleList.xaml",
+              "RelativeToolTip": "TRPO12\\Pages\\RoleList.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-27T16:10:16.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Models\\UserProfile.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Models\\UserProfile.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Models\\UserProfile.cs",
+              "RelativeToolTip": "TRPO12\\Models\\UserProfile.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T09:01:58.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RoleList.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\RoleList.xaml.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\RoleList.xaml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\RoleList.xaml.cs",
+              "RelativeToolTip": "TRPO12\\Pages\\RoleList.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T16:36:25.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RoleForm.xaml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\RoleForm.xaml",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\RoleForm.xaml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\RoleForm.xaml",
+              "RelativeToolTip": "TRPO12\\Pages\\RoleForm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-27T16:09:54.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserInterestGroupService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Service\\UserInterestGroupService.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Service\\UserInterestGroupService.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Service\\UserInterestGroupService.cs",
+              "RelativeToolTip": "TRPO12\\Service\\UserInterestGroupService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwCIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:02:49.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DataValidation.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ValidationRules\\DataValidation.cs",
+              "RelativeDocumentMoniker": "TRPO12\\ValidationRules\\DataValidation.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ValidationRules\\DataValidation.cs",
+              "RelativeToolTip": "TRPO12\\ValidationRules\\DataValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T18:59:53.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RolesService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Service\\RolesService.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Service\\RolesService.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Service\\RolesService.cs",
+              "RelativeToolTip": "TRPO12\\Service\\RolesService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T16:13:03.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "InterestGroupService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Service\\InterestGroupService.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Service\\InterestGroupService.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Service\\InterestGroupService.cs",
+              "RelativeToolTip": "TRPO12\\Service\\InterestGroupService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:55:36.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TRPO12\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\MainWindow.xaml.cs",
+              "RelativeToolTip": "TRPO12\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:08:26.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ObservableObject.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ObservableObject.cs",
+              "RelativeDocumentMoniker": "TRPO12\\ObservableObject.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ObservableObject.cs",
+              "RelativeToolTip": "TRPO12\\ObservableObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T16:27:55.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "TRPO12\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\MainWindow.xaml",
+              "RelativeToolTip": "TRPO12\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-30T13:08:30.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "TRPO12\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\AssemblyInfo.cs",
+              "RelativeToolTip": "TRPO12\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:42:15.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\App.xaml.cs",
+              "RelativeDocumentMoniker": "TRPO12\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\App.xaml.cs",
+              "RelativeToolTip": "TRPO12\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:41:34.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\App.xaml",
+              "RelativeDocumentMoniker": "TRPO12\\App.xaml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\App.xaml",
+              "RelativeToolTip": "TRPO12\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-31T03:53:59.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "NumberValidation.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ValidationRules\\NumberValidation.cs",
+              "RelativeDocumentMoniker": "TRPO12\\ValidationRules\\NumberValidation.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ValidationRules\\NumberValidation.cs",
+              "RelativeToolTip": "TRPO12\\ValidationRules\\NumberValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T17:13:00.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PasswordValidation.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ValidationRules\\PasswordValidation.cs",
+              "RelativeDocumentMoniker": "TRPO12\\ValidationRules\\PasswordValidation.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ValidationRules\\PasswordValidation.cs",
+              "RelativeToolTip": "TRPO12\\ValidationRules\\PasswordValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T04:27:36.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "NecessarilyValidation.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ValidationRules\\NecessarilyValidation.cs",
+              "RelativeDocumentMoniker": "TRPO12\\ValidationRules\\NecessarilyValidation.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ValidationRules\\NecessarilyValidation.cs",
+              "RelativeToolTip": "TRPO12\\ValidationRules\\NecessarilyValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T17:00:47.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "NameValidation.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ValidationRules\\NameValidation.cs",
+              "RelativeDocumentMoniker": "TRPO12\\ValidationRules\\NameValidation.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ValidationRules\\NameValidation.cs",
+              "RelativeToolTip": "TRPO12\\ValidationRules\\NameValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T04:47:24.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "LoginValidation.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ValidationRules\\LoginValidation.cs",
+              "RelativeDocumentMoniker": "TRPO12\\ValidationRules\\LoginValidation.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ValidationRules\\LoginValidation.cs",
+              "RelativeToolTip": "TRPO12\\ValidationRules\\LoginValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T03:43:30.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "EmailValidation.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ValidationRules\\EmailValidation.cs",
+              "RelativeDocumentMoniker": "TRPO12\\ValidationRules\\EmailValidation.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\ValidationRules\\EmailValidation.cs",
+              "RelativeToolTip": "TRPO12\\ValidationRules\\EmailValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T04:26:32.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Default.xaml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Styles\\Theme\\Default.xaml",
+              "RelativeDocumentMoniker": "TRPO12\\Styles\\Theme\\Default.xaml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Styles\\Theme\\Default.xaml",
+              "RelativeToolTip": "TRPO12\\Styles\\Theme\\Default.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-14T12:38:08.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Dark.xaml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Styles\\Theme\\Dark.xaml",
+              "RelativeDocumentMoniker": "TRPO12\\Styles\\Theme\\Dark.xaml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Styles\\Theme\\Dark.xaml",
+              "RelativeToolTip": "TRPO12\\Styles\\Theme\\Dark.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-14T12:37:57.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "BaseDbService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Service\\BaseDbService.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Service\\BaseDbService.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Service\\BaseDbService.cs",
+              "RelativeToolTip": "TRPO12\\Service\\BaseDbService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T16:08:10.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "RoleForm.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\RoleForm.xaml.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Pages\\RoleForm.xaml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Pages\\RoleForm.xaml.cs",
+              "RelativeToolTip": "TRPO12\\Pages\\RoleForm.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T16:32:25.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Models\\User.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Models\\User.cs",
+              "RelativeToolTip": "TRPO12\\Models\\User.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T14:06:54.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Models\\Role.cs",
+              "RelativeToolTip": "TRPO12\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T15:38:52.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "InterestGroup.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Models\\InterestGroup.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Models\\InterestGroup.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Models\\InterestGroup.cs",
+              "RelativeToolTip": "TRPO12\\Models\\InterestGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T10:21:44.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "20260306165456_AddInterestGroup.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Migrations\\20260306165456_AddInterestGroup.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Migrations\\20260306165456_AddInterestGroup.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Migrations\\20260306165456_AddInterestGroup.cs",
+              "RelativeToolTip": "TRPO12\\Migrations\\20260306165456_AddInterestGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T16:54:56.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20260228101811_InitialSetup.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Migrations\\20260228101811_InitialSetup.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Migrations\\20260228101811_InitialSetup.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Migrations\\20260228101811_InitialSetup.cs",
+              "RelativeToolTip": "TRPO12\\Migrations\\20260228101811_InitialSetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:31:16.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "PhoneConverter.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Converter\\PhoneConverter.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Converter\\PhoneConverter.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Converter\\PhoneConverter.cs",
+              "RelativeToolTip": "TRPO12\\Converter\\PhoneConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T17:10:17.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "TRPO12\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T14:00:33.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ModeratorConvertor.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Converter\\ModeratorConvertor.cs",
+              "RelativeDocumentMoniker": "TRPO12\\Converter\\ModeratorConvertor.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12_Primer-main\\TRPO12\\TRPO12\\Converter\\ModeratorConvertor.cs",
+              "RelativeToolTip": "TRPO12\\Converter\\ModeratorConvertor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:03:18.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "XamlReader.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs",
+              "ToolTip": "C:\\Users\\admin\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAAO0BAAAAAAAAAAAewP4BAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T10:46:24.584Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20260130142923_InitialDB.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12\\TRPO12\\TRPO12\\Migrations\\20260130142923_InitialDB.cs",
+              "RelativeDocumentMoniker": "..\\..\\TRPO12\\TRPO12\\TRPO12\\Migrations\\20260130142923_InitialDB.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12\\TRPO12\\TRPO12\\Migrations\\20260130142923_InitialDB.cs",
+              "RelativeToolTip": "..\\..\\TRPO12\\TRPO12\\TRPO12\\Migrations\\20260130142923_InitialDB.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T14:29:23.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20260130142734_InitialDB.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12\\TRPO12\\TRPO12\\Migrations\\20260130142734_InitialDB.cs",
+              "RelativeDocumentMoniker": "..\\..\\TRPO12\\TRPO12\\TRPO12\\Migrations\\20260130142734_InitialDB.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12\\TRPO12\\TRPO12\\Migrations\\20260130142734_InitialDB.cs",
+              "RelativeToolTip": "..\\..\\TRPO12\\TRPO12\\TRPO12\\Migrations\\20260130142734_InitialDB.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T14:27:34.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20260130142046_InitialDB.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12\\TRPO12\\TRPO12\\Migrations\\20260130142046_InitialDB.cs",
+              "RelativeDocumentMoniker": "..\\..\\TRPO12\\TRPO12\\TRPO12\\Migrations\\20260130142046_InitialDB.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TRPO\\TRPO12\\TRPO12\\TRPO12\\Migrations\\20260130142046_InitialDB.cs",
+              "RelativeToolTip": "..\\..\\TRPO12\\TRPO12\\TRPO12\\Migrations\\20260130142046_InitialDB.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T14:20:46.262Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
